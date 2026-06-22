@@ -128,7 +128,7 @@ router.post("/menu-items", requireAuth, async (req, res) => {
 });
 
 router.get("/menu-items/:id", requireAuth, async (req, res) => {
-  const id = parseInt(req.params["id"]!);
+  const id = parseInt(req.params["id"] as string);
   if (isNaN(id)) {
     res.status(400).json({ error: "Bad Request", message: "Invalid id" });
     return;
@@ -165,7 +165,7 @@ router.get("/menu-items/:id", requireAuth, async (req, res) => {
 });
 
 router.put("/menu-items/:id", requireAuth, async (req, res) => {
-  const id = parseInt(req.params["id"]!);
+  const id = parseInt(req.params["id"] as string);
   if (isNaN(id)) {
     res.status(400).json({ error: "Bad Request", message: "Invalid id" });
     return;
@@ -227,7 +227,7 @@ router.put("/menu-items/:id", requireAuth, async (req, res) => {
 });
 
 router.delete("/menu-items/:id", requireAuth, async (req, res) => {
-  const id = parseInt(req.params["id"]!);
+  const id = parseInt(req.params["id"] as string);
   if (isNaN(id)) {
     res.status(400).json({ error: "Bad Request", message: "Invalid id" });
     return;
