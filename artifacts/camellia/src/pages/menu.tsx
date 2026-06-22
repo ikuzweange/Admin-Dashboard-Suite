@@ -9,6 +9,7 @@ import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import logoImg from "/camellia-logo.png";
 import heroBgImg from "@assets/Screenshot_2026-05-15_033242_1782165032139.png";
+import footerBgImg from "@assets/ChatGPT_Image_May_25,_2026,_04_55_55_PM_1782165618062.png";
 
 function formatPrice(price: number) {
   return `RWF ${price.toLocaleString()}`;
@@ -184,11 +185,21 @@ export default function MenuPage() {
       </div>
 
       {/* Footer */}
-      <footer className="border-t border-border bg-card mt-10">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 py-8 text-center">
-          <p className="font-serif text-lg font-medium mb-2">CAMELLIA</p>
-          <p className="text-xs text-muted-foreground mb-4">Restaurant & Café — Kigali, Rwanda</p>
-          <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 text-xs text-muted-foreground max-w-xl mx-auto">
+      <footer className="relative mt-10 overflow-hidden border-t border-border">
+        {/* Background image */}
+        <img
+          src={footerBgImg}
+          alt=""
+          aria-hidden="true"
+          className="absolute inset-0 w-full h-full object-cover object-center"
+        />
+        {/* Transparent overlay — dark enough for readability */}
+        <div className="absolute inset-0 bg-black/70 backdrop-blur-[1px]" />
+
+        <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 py-10 text-center">
+          <img src={logoImg} alt="Camellia" className="h-14 w-auto object-contain mx-auto mb-3 opacity-90" />
+          <p className="text-xs text-white/60 mb-5">Restaurant & Café — Kigali, Rwanda</p>
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 text-xs text-white/50 max-w-xl mx-auto">
             <span>MIC Building: 0790 555 553</span>
             <span>KBC Building: 0790 555 554</span>
             <span>Kisimenti/Remera: 0790 555 556</span>
@@ -196,10 +207,10 @@ export default function MenuPage() {
             <span>KCM/UTC Building: 0790 555 557</span>
             <span>M.Peace Plaza: 0790 555 559</span>
           </div>
-          <p className="text-xs text-muted-foreground/60 mt-6">
+          <p className="text-xs text-white/30 mt-6">
             &copy; {new Date().getFullYear()} Camellia Restaurant. All rights reserved.
           </p>
-          <Link href="/admin/login" className="inline-block mt-4 text-xs text-muted-foreground/30 hover:text-muted-foreground/60 transition-colors">
+          <Link href="/admin/login" className="inline-block mt-4 text-xs text-white/20 hover:text-white/50 transition-colors">
             Staff login
           </Link>
         </div>
