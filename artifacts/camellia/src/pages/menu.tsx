@@ -42,14 +42,9 @@ export default function MenuPage() {
       <header className="sticky top-0 z-20 bg-background/95 backdrop-blur border-b border-border">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
           <img src={logoImg} alt="Camellia" className="h-10 w-auto object-contain" />
-          <div className="flex items-center gap-2">
-            <Link href="/admin/login" className="text-xs text-muted-foreground hover:text-foreground transition-colors px-2 py-1 rounded">
-              Admin
-            </Link>
-            <Button variant="ghost" size="icon" onClick={toggleTheme} data-testid="button-toggle-theme">
-              {theme === "dark" ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
-            </Button>
-          </div>
+          <Button variant="ghost" size="icon" onClick={toggleTheme} data-testid="button-toggle-theme">
+            {theme === "dark" ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+          </Button>
         </div>
       </header>
 
@@ -204,6 +199,9 @@ export default function MenuPage() {
           <p className="text-xs text-muted-foreground/60 mt-6">
             &copy; {new Date().getFullYear()} Camellia Restaurant. All rights reserved.
           </p>
+          <Link href="/admin/login" className="inline-block mt-4 text-xs text-muted-foreground/30 hover:text-muted-foreground/60 transition-colors">
+            Staff login
+          </Link>
         </div>
       </footer>
     </div>
