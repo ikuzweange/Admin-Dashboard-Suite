@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Camellia Restaurant"
+version = "1.0.0"
+id = "artifacts/camellia"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18348
+
+[services.development]
+run = "pnpm --filter @workspace/camellia run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/camellia", "run", "build" ]
+publicDir = "artifacts/camellia/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18348"
+BASE_PATH = "/"

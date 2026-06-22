@@ -1,0 +1,141 @@
+ADMIN DASHBOARD DESIGN:
+The admin dashboard must visually feel like part of the same brand ecosystem but with a more professional management interface.
+
+Dashboard style:
+- modern SaaS admin dashboard
+- dark/light mode
+- premium cards
+- elegant sidebar
+- smooth transitions
+- responsive admin tables
+- tablet friendly controls
+- mobile admin navigation drawer
+
+ADMIN DASHBOARD STRUCTURE:
+1. Login Page
+- secure admin authentication with username ad password (don't use email)
+- elegant branded login UI
+- session protection
+- show demo credentials
+
+2. Dashboard Overview
+- total menu items
+- total categories
+- active/inactive items
+- realtime statistics
+- recent activity
+
+3. Menu Item Management
+Each menu item MUST support FULL CRUD OPERATIONS:
+
+- Create item
+- Read/View item
+- Update/Edit item
+- Delete item
+
+ITEM FIELDS:
+- item name
+- description
+- price
+- category
+- availability status
+- timestamps
+
+4. Category Management
+Full CRUD OPERATIONS:
+- Create category
+- Read category
+- Update category
+- Delete category
+
+5. Dashboard UX FEATURES
+- realtime updates
+- search and filtering
+- pagination
+- confirmation modal before delete
+- toast notifications
+- loading states
+- responsive forms
+- validation messages
+- responsive tables/cards
+
+VERY IMPORTANT:
+Changes made in admin dashboard must instantly reflect in the public menu across every connected device in realtime.
+
+DO NOT INCLUDE:
+- order management
+- payment systems
+- image upload
+- delivery system
+- customer accounts
+
+TECH STACK:
+- Next.js
+- Tailwind CSS
+- PostgreSQL
+- Supabase realtime OR socket.io
+- Node.js backend
+- JWT authentication
+
+DATABASE TABLES:
+- admins
+- categories
+- menu_items
+
+DATABASE FEATURES:
+- relational structure
+- timestamps
+- optimized queries
+- realtime subscriptions
+
+SECURITY REQUIREMENTS:
+- protected admin routes
+- JWT/session authentication
+- SQL injection protection
+- secure environment variables
+- API validation
+- rate limiting
+- error handling
+
+PERFORMANCE REQUIREMENTS:
+- SEO optimized
+- scalable architecture
+- clean reusable components
+- production-ready folder structure
+- optimized rendering
+- fast loading speed
+
+DEPLOYMENT:
+Prepare the system for:
+- Vercel deployment
+- Render/Railway backend deployment
+
+GENERATE:
+- full frontend
+- hidden admin dashboard
+- realtime synchronization
+- backend API
+- PostgreSQL schema
+- authentication system
+- CRUD operations
+- responsive UI
+- clean architecture
+- README setup instructions
+- environment configuration
+
+IMPORTANT UI ACCURACY REQUIREMENT:
+
+Carefully analyze the uploaded restaurant menu PDF and recreate the visual UI structure as closely as possible in responsive web format.
+
+The generated UI must preserve:
+- section ordering
+- typography hierarchy
+- spacing proportions
+- premium menu aesthetics
+- category grouping
+- elegant restaurant booklet feeling
+- balanced text alignment
+- visual density
+- menu organization style
+
+The goal is to create a responsive digital version that feels extremely close to the uploaded PDF design while modernizing it for web and mobile responsiveness.

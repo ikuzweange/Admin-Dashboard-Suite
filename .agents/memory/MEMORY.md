@@ -1,0 +1,3 @@
+- [Camellia custom-fetch export](camellia-api-client.md) — `@workspace/api-client-react` needs `"./custom-fetch"` in exports or Vite crashes on import.
+- [Camellia seed approach](camellia-seed.md) — bcryptjs not in catalog; seed via inline Node.js script using pnpm store absolute paths.
+- [Camellia socket path](camellia-socket.md) — Socket.io path `/api/socket.io` must match server (lib/socket.ts) and client (menu.tsx).
