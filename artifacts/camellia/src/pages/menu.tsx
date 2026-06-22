@@ -7,6 +7,8 @@ import { Sun, Moon, Phone, Globe, MapPin } from "lucide-react";
 import { useTheme } from "@/contexts/ThemeContext";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
+import logoImg from "/camellia-logo.png";
+import heroBgImg from "@assets/Screenshot_2026-05-15_033242_1782165032139.png";
 
 function formatPrice(price: number) {
   return `RWF ${price.toLocaleString()}`;
@@ -39,10 +41,7 @@ export default function MenuPage() {
       {/* Header */}
       <header className="sticky top-0 z-20 bg-background/95 backdrop-blur border-b border-border">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
-          <div>
-            <h1 className="font-serif text-xl font-semibold tracking-wide">CAMELLIA</h1>
-            <p className="text-xs text-muted-foreground tracking-widest uppercase">Restaurant & Café</p>
-          </div>
+          <img src={logoImg} alt="Camellia" className="h-10 w-auto object-contain" />
           <div className="flex items-center gap-2">
             <Link href="/admin/login" className="text-xs text-muted-foreground hover:text-foreground transition-colors px-2 py-1 rounded">
               Admin
@@ -54,18 +53,31 @@ export default function MenuPage() {
         </div>
       </header>
 
-      {/* Hero */}
-      <div className="border-b border-border bg-card">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 py-10 sm:py-14 text-center">
-          <p className="text-xs tracking-[0.3em] uppercase text-primary font-medium mb-3">Est. in Kigali</p>
-          <h2 className="font-serif text-3xl sm:text-4xl font-semibold mb-4">Our Menu</h2>
-          <p className="text-sm text-muted-foreground max-w-md mx-auto leading-relaxed">
+      {/* Hero — full-width background image */}
+      <div className="relative overflow-hidden border-b border-border" style={{ minHeight: "420px" }}>
+        <img
+          src={heroBgImg}
+          alt="Cafe Camellia"
+          className="absolute inset-0 w-full h-full object-cover object-top"
+        />
+        {/* Dark gradient overlay for readability */}
+        <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/70" />
+
+        <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 py-16 sm:py-24 text-center flex flex-col items-center">
+          {/* Logo centered in hero */}
+          <img
+            src={logoImg}
+            alt="Camellia — The Art of Good Coffee"
+            className="h-28 sm:h-36 w-auto object-contain mb-6 drop-shadow-2xl"
+          />
+          <h2 className="font-serif text-4xl sm:text-5xl font-bold text-white mb-3 drop-shadow-lg">Our Menu</h2>
+          <p className="text-sm text-white/80 max-w-md mx-auto leading-relaxed">
             Crafted with care — from freshly brewed single-origin coffees to hearty kingsize meals.
             All prices in Rwandan Francs.
           </p>
 
           {/* Contact strip */}
-          <div className="mt-8 flex flex-wrap justify-center gap-4 text-xs text-muted-foreground">
+          <div className="mt-8 flex flex-wrap justify-center gap-5 text-xs text-white/70">
             <span className="flex items-center gap-1.5"><Phone className="w-3 h-3" />0788 309 808</span>
             <span className="flex items-center gap-1.5"><Globe className="w-3 h-3" />www.camelliarw.com</span>
             <span className="flex items-center gap-1.5"><MapPin className="w-3 h-3" />Multiple Kigali Locations</span>
